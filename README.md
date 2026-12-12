@@ -39,7 +39,7 @@ It helps users understand how account information, balance calculations, and con
 4. Run:
 
 ```bash
-python main.py
+python smart_banking_system.py
 ```
 ## 🎯 What I Learned
 - Managing account-related information.
